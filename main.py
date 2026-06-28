@@ -152,7 +152,7 @@ from PIL import Image
 import google.generativeai as genai
 
 # Gemini API Key
-api_key = st.secrets["GEMINI_API_KEY"]
+GEMINI_API_KEY = st.secrets["GEMINI_API_KEY"]
 
 genai.configure(api_key=GEMINI_API_KEY)
 
